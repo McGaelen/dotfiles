@@ -398,10 +398,10 @@ wallpaper_scheme = "m3-tonal-spot"
 directory = "/home/gaelen/dotfiles/wallpapers"
 
     [wallpaper.default]
-    path = "/home/gaelen/dotfiles/wallpapers/media--file--1799840_20-11-24-2026.jpg"
+    path = "/home/gaelen/dotfiles/wallpapers/queens domain.jpg"
 
     [wallpaper.last]
-    path = "/home/gaelen/dotfiles/wallpapers/media--file--1799840_20-11-24-2026.jpg"
+    path = "/home/gaelen/dotfiles/wallpapers/queens domain.jpg"
 
     [wallpaper.monitor.DP-2]
     fill_color = "#000000"
@@ -413,7 +413,7 @@ directory = "/home/gaelen/dotfiles/wallpapers"
     path = "/home/gaelen/dotfiles/wallpapers/valheim lox.jpeg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/gaelen/dotfiles/wallpapers/media--file--1799840_20-11-24-2026.jpg"
+    path = "/home/gaelen/dotfiles/wallpapers/queens domain.jpg"
 
 [widget.Vicinae]
 glyph = "apps-filled"
