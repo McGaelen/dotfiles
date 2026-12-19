@@ -7,7 +7,7 @@ enable_sounds = false
 order = [ "default" ]
 
     [bar.default]
-    background_opacity = 0.53999998793005943
+    background_opacity = 0.5399999879300594
     center = []
     concave_edge_corners = false
     contact_shadow = true
@@ -87,7 +87,7 @@ width = 780
     type = "system"
 
 [dock]
-background_opacity = 0.53999998793005943
+background_opacity = 0.5399999879300594
 icon_shadow = true
 magnification = false
 pinned = [ "com.system76.CosmicFiles" ]
@@ -237,11 +237,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 872.5
-    cy = 943.32513427734375
+    cx = 720.0
+    cy = 778.0001220703125
     output = "eDP-1"
-    placement_height = 1164.0
-    placement_width = 1745.0
+    placement_height = 960.0
+    placement_width = 1440.0
     rotation = 0.0
     type = "login_box"
 
@@ -266,8 +266,8 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@winit"]
     box_height = 196.0
     box_width = 810.0
-    cx = 812.80816650390625
-    cy = 609.05010986328125
+    cx = 812.8081665039062
+    cy = 609.0501098632812
     output = "winit"
     placement_height = 1079.0
     placement_width = 1641.0
@@ -297,11 +297,11 @@ enabled = true
 force = true
 
 [notification]
-background_opacity = 0.69999998435378075
+background_opacity = 0.6999999843537807
 layer = "overlay"
 
 [osd]
-background_opacity = 0.69999998435378075
+background_opacity = 0.6999999843537807
 
     [osd.kinds]
     keyboard_layout = false
@@ -398,10 +398,10 @@ wallpaper_scheme = "m3-tonal-spot"
 directory = "/home/gaelen/dotfiles/wallpapers"
 
     [wallpaper.default]
-    path = "/home/gaelen/dotfiles/wallpapers/valheim lox.jpeg"
+    path = "/home/gaelen/dotfiles/wallpapers/media--file--1799840_20-11-24-2026.jpg"
 
     [wallpaper.last]
-    path = "/home/gaelen/dotfiles/wallpapers/valheim lox.jpeg"
+    path = "/home/gaelen/dotfiles/wallpapers/media--file--1799840_20-11-24-2026.jpg"
 
     [wallpaper.monitor.DP-2]
     fill_color = "#000000"
@@ -411,6 +411,9 @@ directory = "/home/gaelen/dotfiles/wallpapers"
 
     [wallpaper.monitors.DP-2]
     path = "/home/gaelen/dotfiles/wallpapers/valheim lox.jpeg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/gaelen/dotfiles/wallpapers/media--file--1799840_20-11-24-2026.jpg"
 
 [widget.Vicinae]
 glyph = "apps-filled"
@@ -454,7 +457,7 @@ capsule_padding = 19
 capsule_radius = "auto"
 font_scale = 1.1500000000000001
 icon_scale = 1.6500000000000001
-scale = 0.85000000000000009
+scale = 0.8500000000000001
 show_all_outputs = true
 show_window_title = true
 window_title_max_width = 150
