@@ -142,6 +142,7 @@
     "metrics": false
   },
   "terminal": {
+    "dock": "right",
     "keep_selection_on_copy": false,
     "alternate_scroll": "on",
     "font_family": "IntoneMono Nerd Font",

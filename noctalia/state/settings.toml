@@ -121,11 +121,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
     box_height = 196.0
     box_width = 720.0
-    cx = 1280.0008544921875
-    cy = 1321.0010986328125
+    cx = 1536.0010986328125
+    cy = 1585.201416015625
     output = "DP-1"
-    placement_height = 1440.0
-    placement_width = 2560.0
+    placement_height = 1728.0
+    placement_width = 3072.0
     rotation = 0.0
     type = "login_box"
 
@@ -344,7 +344,7 @@ polkit_agent = true
 
     [shell.screen_corners]
     enabled = true
-    size = 28
+    size = 31
 
     [[shell.session.actions]]
     action = "lock"
@@ -407,10 +407,10 @@ directory = "/home/gaelen/dotfiles/wallpapers"
     fill_color = "#000000"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/gaelen/dotfiles/wallpapers/valheim lox.jpeg"
+    path = "/home/gaelen/dotfiles/wallpapers/queens domain.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/gaelen/dotfiles/wallpapers/valheim lox.jpeg"
+    path = "/home/gaelen/dotfiles/wallpapers/queens domain.jpg"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/gaelen/dotfiles/wallpapers/queens domain.jpg"
