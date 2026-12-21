@@ -17,6 +17,7 @@ layout {
   border {
     on
     width 2
+    inactive-color "#000000"
   }
 
   tab-indicator {
