@@ -391,7 +391,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk3", "gtk4", "niri", "qt" ]
+    builtin_ids = [ "gtk3", "gtk4", "niri", "qt" ]
     community_ids = [ "vicinae" ]
 
 [wallpaper]
